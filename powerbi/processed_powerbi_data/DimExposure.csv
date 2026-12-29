@@ -1,0 +1,8 @@
+exposure_key,exposure_identifier,exposure_name,is_total_exposure
+1,Exposure gradient: Total,Exposure gradient: Total,1
+2,"Exposure gradient: 4 - Highest exposure, low task variability","Exposure gradient: 4 - Highest exposure, low task variability",0
+3,"Exposure gradient: 3 - Significant exposure, high task variability","Exposure gradient: 3 - Significant exposure, high task variability",0
+4,"Exposure gradient: 2 - Moderate exposure, high task variability","Exposure gradient: 2 - Moderate exposure, high task variability",0
+5,"Exposure gradient: 1 - Low exposure, high task variability","Exposure gradient: 1 - Low exposure, high task variability",0
+6,"Exposure gradient: Minimal exposure, moderate task variability","Exposure gradient: Minimal exposure, moderate task variability",0
+7,Exposure gradient: X - Not elsewhere classified,Exposure gradient: X - Not elsewhere classified,0

@@ -1,0 +1,36 @@
+[
+  {
+    "name": "oecd_official",
+    "url": "https://aicapabilityindicators.oecd.org/assets/data/OECD%20AI%20Capability%20Gap%20Index_public%20data.xlsx",
+    "status": "official",
+    "available": true,
+    "file": "data/raw/oecd/OECD AI Capability Gap Index_public data.xlsx",
+    "bytes": 238137,
+    "sha256": "11643c1e5aa002613a8652c15aa93975652089eda5d005017e7ea165ead24dcd",
+    "obtained": "2026-12-27"
+  },
+  {
+    "name": "ilo_genai_scores",
+    "url": "https://raw.githubusercontent.com/pgmyrek/2025_GenAI_scores_ISCO08/ce5fc25c2a0db2757c5bfa797c4cfc8b408431ea/Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx",
+    "status": "paper authors' repository, CC BY 4.0",
+    "available": true,
+    "file": "data/raw/supplementary/Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx",
+    "bytes": 2598951,
+    "sha256": "c1940b87e7293b1eb95b530b6d3da7cd806b61d217c4bff1e69372b2cff5c90a",
+    "obtained": "2026-12-21"
+  },
+  {
+    "name": "ilostat_genai_employment",
+    "status": "official, manual download",
+    "url": "https://ilostat.ilo.org/data/",
+    "available": true,
+    "files": [
+      {
+        "file": "EMP_TEMP_SEX_GAI_NB_A-20261223T1354.csv",
+        "bytes": 600180,
+        "sha256": "5da902160dded75e93387b2b21a18ba87555631e7de879408522cee27da1d9be",
+        "obtained": "2026-12-27"
+      }
+    ]
+  }
+]

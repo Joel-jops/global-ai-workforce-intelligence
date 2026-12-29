@@ -1,0 +1,428 @@
+isco_key,isco_code,occupation_title,major_group
+1,1111,Legislators,1 - Managers
+2,1112,Senior Government Officials,1 - Managers
+3,1113,Traditional Chiefs and Heads of Villages,1 - Managers
+4,1114,Senior Officials of Special-interest Organizations,1 - Managers
+5,1120,Managing Directors and Chief Executives,1 - Managers
+6,1211,Finance Managers,1 - Managers
+7,1212,Human Resource Managers,1 - Managers
+8,1213,Policy and Planning Managers,1 - Managers
+9,1219,Business Services and Administration Managers Not Elsewhere Classified,1 - Managers
+10,1221,Sales and Marketing Managers,1 - Managers
+11,1222,Advertising and Public Relations Managers,1 - Managers
+12,1223,Research and Development Managers,1 - Managers
+13,1311,Agricultural and Forestry Production Managers,1 - Managers
+14,1312,Aquaculture and Fisheries Production Managers,1 - Managers
+15,1321,Manufacturing Managers,1 - Managers
+16,1322,Mining Managers,1 - Managers
+17,1323,Construction Managers,1 - Managers
+18,1324,"Supply, Distribution and Related Managers",1 - Managers
+19,1330,Information and Communications Technology Service Managers,1 - Managers
+20,1341,Child Care Service Managers,1 - Managers
+21,1342,Health Service Managers,1 - Managers
+22,1343,Aged Care Service Managers,1 - Managers
+23,1344,Social Welfare Managers,1 - Managers
+24,1345,Education Managers,1 - Managers
+25,1346,Financial and Insurance Services Branch managers,1 - Managers
+26,1349,Professional Services Managers Not Elsewhere Classified,1 - Managers
+27,1411,Hotel Managers,1 - Managers
+28,1412,Restaurant Managers,1 - Managers
+29,1420,Retail and Wholesale Trade Managers,1 - Managers
+30,1431,"Sports, Recreation and Cultural Centre Managers",1 - Managers
+31,2111,Physicists and Astronomers,2 - Professionals
+32,2112,Meteorologists,2 - Professionals
+33,2113,Chemists,2 - Professionals
+34,2114,Geologists and geophysicists,2 - Professionals
+35,2120,"Mathematicians, Actuaries and Statisticians",2 - Professionals
+36,2131,"Biologists, Botanists, Zoologists and Related Professionals",2 - Professionals
+37,2132,"Farming, Forestry and Fisheries Advisers",2 - Professionals
+38,2133,Environmental Protection Professionals,2 - Professionals
+39,2141,Industrial and Production Engineers,2 - Professionals
+40,2142,Civil Engineers,2 - Professionals
+41,2143,Environmental Engineers,2 - Professionals
+42,2144,Mechanical Engineers,2 - Professionals
+43,2145,Chemical Engineers,2 - Professionals
+44,2146,"Mining Engineers, Metallurgists and Related Professionals",2 - Professionals
+45,2149,Engineering Professionals Not Elsewhere Classified,2 - Professionals
+46,2151,Electrical Engineers,2 - Professionals
+47,2152,Electronics Engineers,2 - Professionals
+48,2153,Telecommunications Engineers,2 - Professionals
+49,2161,Building Architects,2 - Professionals
+50,2162,Landscape Architects,2 - Professionals
+51,2163,Product and Garment Designers,2 - Professionals
+52,2164,Town and Traffic Planners,2 - Professionals
+53,2165,Cartographers and Surveyors,2 - Professionals
+54,2166,Graphic and Multimedia Designers,2 - Professionals
+55,2211,Generalist Medical Practitioners,2 - Professionals
+56,2212,Specialist Medical Practitioners,2 - Professionals
+57,2221,Nursing Professionals,2 - Professionals
+58,2222,Midwifery Professionals,2 - Professionals
+59,2230,Traditional and Complementary Medicine Professionals,2 - Professionals
+60,2240,Paramedical Practitioners,2 - Professionals
+61,2250,Veterinarians,2 - Professionals
+62,2261,Dentists,2 - Professionals
+63,2262,Pharmacists,2 - Professionals
+64,2263,Environmental and Occupational Health and Hygiene Professionals,2 - Professionals
+65,2264,Physiotherapists,2 - Professionals
+66,2265,Dieticians and Nutritionists,2 - Professionals
+67,2266,Audiologists and Speech Therapists,2 - Professionals
+68,2267,Optometrists and Ophthalmic Opticians,2 - Professionals
+69,2269,Health Professionals Not Elsewhere Classified,2 - Professionals
+70,2310,University and Higher Education Teachers,2 - Professionals
+71,2320,Vocational Education Teachers,2 - Professionals
+72,2330,Secondary Education Teachers,2 - Professionals
+73,2341,Primary School Teachers,2 - Professionals
+74,2342,Early Childhood Educators,2 - Professionals
+75,2351,Education Methods Specialists,2 - Professionals
+76,2352,Special Needs Teachers,2 - Professionals
+77,2353,Other Language Teachers,2 - Professionals
+78,2354,Other Music Teachers,2 - Professionals
+79,2355,Other Arts Teachers,2 - Professionals
+80,2356,Information Technology Trainers,2 - Professionals
+81,2359,Teaching Professionals Not Elsewhere Classified,2 - Professionals
+82,2411,Accountants,2 - Professionals
+83,2412,Financial and Investment Advisers,2 - Professionals
+84,2413,Financial Analysts,2 - Professionals
+85,2421,Management and Organization Analysts,2 - Professionals
+86,2422,Policy Administration Professionals,2 - Professionals
+87,2423,Personnel and Careers Professionals,2 - Professionals
+88,2424,Training and Staff Development Professionals,2 - Professionals
+89,2431,Advertising and Marketing Professionals,2 - Professionals
+90,2432,Public Relations Professionals,2 - Professionals
+91,2433,Technical and Medical Sales Professionals (excluding ICT),2 - Professionals
+92,2434,Information and Communications Technology Sales Professionals,2 - Professionals
+93,2511,Systems Analysts,2 - Professionals
+94,2512,Software Developers,2 - Professionals
+95,2513,Web and Multimedia Developers,2 - Professionals
+96,2514,Applications Programmers,2 - Professionals
+97,2519,Software and Applications Developers and Analysts Not Elsewhere Classified,2 - Professionals
+98,2521,Database Designers and Administrators,2 - Professionals
+99,2522,Systems Aministrators,2 - Professionals
+100,2523,Computer Network Professionals,2 - Professionals
+101,2529,Database and Network Professionals Not Elsewhere Classified,2 - Professionals
+102,2611,Lawyers,2 - Professionals
+103,2612,Judges,2 - Professionals
+104,2619,Legal Professionals Not Elsewhere Classified,2 - Professionals
+105,2621,Archivists and Curators,2 - Professionals
+106,2622,Librarians and Related Information Professionals,2 - Professionals
+107,2631,Economists,2 - Professionals
+108,2632,"Sociologists, Anthropologists and Related Professionals",2 - Professionals
+109,2633,"Philosophers, Historians and Political Scientists",2 - Professionals
+110,2634,Psychologists,2 - Professionals
+111,2635,Social Work and Counselling Professionals,2 - Professionals
+112,2636,Religious Professionals,2 - Professionals
+113,2641,Authors and Related Writers,2 - Professionals
+114,2642,Journalists,2 - Professionals
+115,2643,"Translators, Interpreters and Other Linguists",2 - Professionals
+116,2651,Visual Artists,2 - Professionals
+117,2652,"Musicians, Singers and Composers",2 - Professionals
+118,2653,Dancers and Choreographers,2 - Professionals
+119,2654,"Film, Stage and Related Directors and Producers",2 - Professionals
+120,2655,Actors,2 - Professionals
+121,2656,"Announcers on Radio, Television and Other Media",2 - Professionals
+122,2659,Creative and Performing Artists Not Elsewhere Classified,2 - Professionals
+123,3111,Chemical and Physical Science Technicians,3 - Technicians and associate professionals
+124,3112,Civil Engineering Technicians,3 - Technicians and associate professionals
+125,3113,Electrical Engineering Technicians,3 - Technicians and associate professionals
+126,3114,Electronics Engineering Technicians,3 - Technicians and associate professionals
+127,3115,Mechanical Engineering Technicians,3 - Technicians and associate professionals
+128,3116,Chemical Engineering Technicians,3 - Technicians and associate professionals
+129,3117,Mining and metallurgical technicians,3 - Technicians and associate professionals
+130,3118,Draughtspersons,3 - Technicians and associate professionals
+131,3119,Physical and Engineering Science Technicians Not Elsewhere Classified,3 - Technicians and associate professionals
+132,3121,Mining Supervisors,3 - Technicians and associate professionals
+133,3122,Manufacturing Supervisors,3 - Technicians and associate professionals
+134,3123,Construction Supervisors,3 - Technicians and associate professionals
+135,3131,Power Production Plant Operators,3 - Technicians and associate professionals
+136,3132,Incinerator and Water Treatment Plant Operators,3 - Technicians and associate professionals
+137,3133,Chemical Processing Plant Controllers,3 - Technicians and associate professionals
+138,3134,Petroleum and Natural Gas Refining Plant Operators,3 - Technicians and associate professionals
+139,3135,Metal Production Process Controllers,3 - Technicians and associate professionals
+140,3141,Life Science Technicians (excluding Medical),3 - Technicians and associate professionals
+141,3142,Agricultural Technicians,3 - Technicians and associate professionals
+142,3143,Forestry Technicians,3 - Technicians and associate professionals
+143,3151,Ships' Engineers,3 - Technicians and associate professionals
+144,3152,Ships' Deck Officers and Pilots,3 - Technicians and associate professionals
+145,3153,Aircraft Pilots and Related Associate Professionals,3 - Technicians and associate professionals
+146,3154,Air Traffic Controllers,3 - Technicians and associate professionals
+147,3155,Air Traffic Safety Electronics Technicians,3 - Technicians and associate professionals
+148,3211,Medical Imaging and Therapeutic Equipment Technicians,3 - Technicians and associate professionals
+149,3212,Medical and Pathology Laboratory Technicians,3 - Technicians and associate professionals
+150,3213,Pharmaceutical Technicians and Assistants,3 - Technicians and associate professionals
+151,3214,Medical and Dental Prosthetic Technicians,3 - Technicians and associate professionals
+152,3221,Nursing Associate Professionals,3 - Technicians and associate professionals
+153,3222,Midwifery Associate Professionals,3 - Technicians and associate professionals
+154,3230,Traditional and Complementary Medicine Associate Professionals,3 - Technicians and associate professionals
+155,3240,Veterinary Technicians and Assistants,3 - Technicians and associate professionals
+156,3251,Dental Assistants and Therapists,3 - Technicians and associate professionals
+157,3252,Medical Records and Health Information Technicians,3 - Technicians and associate professionals
+158,3253,Community Health Workers,3 - Technicians and associate professionals
+159,3254,Dispensing Opticians,3 - Technicians and associate professionals
+160,3255,Physiotherapy Technicians and Assistants,3 - Technicians and associate professionals
+161,3256,Medical Assistants,3 - Technicians and associate professionals
+162,3257,Environmental and Occupational Health Inspectors and Associates,3 - Technicians and associate professionals
+163,3258,Ambulance Workers,3 - Technicians and associate professionals
+164,3259,Health Associate Professionals Not Elsewhere Classified,3 - Technicians and associate professionals
+165,3311,Securities and Finance Dealers and Brokers,3 - Technicians and associate professionals
+166,3312,Credit and Loans Officers,3 - Technicians and associate professionals
+167,3313,Accounting Associate Professionals,3 - Technicians and associate professionals
+168,3314,"Statistical, Mathematical and Related Associate Professionals",3 - Technicians and associate professionals
+169,3315,Valuers and Loss Assessors,3 - Technicians and associate professionals
+170,3321,Insurance Representatives,3 - Technicians and associate professionals
+171,3322,Commercial Sales Representatives,3 - Technicians and associate professionals
+172,3323,Buyers,3 - Technicians and associate professionals
+173,3324,Trade Brokers,3 - Technicians and associate professionals
+174,3331,Clearing and Forwarding Aents,3 - Technicians and associate professionals
+175,3332,Conference and Event Planners,3 - Technicians and associate professionals
+176,3333,Employment agents and contractors,3 - Technicians and associate professionals
+177,3334,Real Estate Agents and Property Managers,3 - Technicians and associate professionals
+178,3339,Business Services Agents Not Elsewhere Classified,3 - Technicians and associate professionals
+179,3341,Office Supervisors,3 - Technicians and associate professionals
+180,3342,Legal Secretaries,3 - Technicians and associate professionals
+181,3343,Administrative and Executive Secretaries,3 - Technicians and associate professionals
+182,3344,Medical Secretaries,3 - Technicians and associate professionals
+183,3351,Customs and Border Inspectors,3 - Technicians and associate professionals
+184,3352,Government Tax and Excise Officials,3 - Technicians and associate professionals
+185,3353,Government Social Benefits Officials,3 - Technicians and associate professionals
+186,3354,Government Licensing Officials,3 - Technicians and associate professionals
+187,3355,Police Inspectors and Detectives,3 - Technicians and associate professionals
+188,3359,Government Regulatory AssociatePprofessionals Not Elsewhere Classified,3 - Technicians and associate professionals
+189,3411,Legal and Related Associate Professionals,3 - Technicians and associate professionals
+190,3412,Social Work Associate Professionals,3 - Technicians and associate professionals
+191,3413,Religious Associate Professionals,3 - Technicians and associate professionals
+192,3421,Athletes and Sports Players,3 - Technicians and associate professionals
+193,3422,"Sports Coaches, Instructors and Officials",3 - Technicians and associate professionals
+194,3423,Fitness and Recreation Instructors and Programme Leaders,3 - Technicians and associate professionals
+195,3431,Photographers,3 - Technicians and associate professionals
+196,3432,Interior Designers and Decorators,3 - Technicians and associate professionals
+197,3433,"Gallery, Museum and Library Technicians",3 - Technicians and associate professionals
+198,3434,Chefs,3 - Technicians and associate professionals
+199,3511,Information and Communications Technology Operations Technicians,3 - Technicians and associate professionals
+200,3512,Information and Communications Technology User Support Technicians,3 - Technicians and associate professionals
+201,3513,Computer Network and Systems Technicians,3 - Technicians and associate professionals
+202,3514,Web Technicians,3 - Technicians and associate professionals
+203,3521,Broadcasting and Audio-visual Technicians,3 - Technicians and associate professionals
+204,3522,Telecommunications Engineering Technicians,3 - Technicians and associate professionals
+205,4110,General Office Clerks,4 - Clerical support workers
+206,4120,Secretaries (general),4 - Clerical support workers
+207,4131,Typists and Word Processing Operators,4 - Clerical support workers
+208,4132,Data Entry Clerks,4 - Clerical support workers
+209,4211,Bank Tellers and Related Clerks,4 - Clerical support workers
+210,4212,"Bookmakers, Croupiers and Related Gaming Workers",4 - Clerical support workers
+211,4213,Pawnbrokers and Money-lenders,4 - Clerical support workers
+212,4214,Debt Collectors and Related Workers,4 - Clerical support workers
+213,4221,Travel Consultants and Clerks,4 - Clerical support workers
+214,4222,Contact Centre Information Clerks,4 - Clerical support workers
+215,4223,Telephone Switchboard Operators,4 - Clerical support workers
+216,4224,Hotel Receptionists,4 - Clerical support workers
+217,4225,Inquiry Clerks,4 - Clerical support workers
+218,4226,Receptionists (general),4 - Clerical support workers
+219,4227,Survey and Market Research Interviewers,4 - Clerical support workers
+220,4229,Client Information Workers Not Elsewhere Classified,4 - Clerical support workers
+221,4311,Accounting and Bookkeeping Clerks,4 - Clerical support workers
+222,4312,"Statistical, Finance and Insurance Clerks",4 - Clerical support workers
+223,4313,Payroll Clerks,4 - Clerical support workers
+224,4321,Stock Clerks,4 - Clerical support workers
+225,4322,Production Clerks,4 - Clerical support workers
+226,4323,Transport Clerks,4 - Clerical support workers
+227,4411,Library Clerks,4 - Clerical support workers
+228,4412,Mail Carriers and Sorting Clerks,4 - Clerical support workers
+229,4413,"Coding, Proofreading and Related Clerks",4 - Clerical support workers
+230,4414,Scribes and Related Workers,4 - Clerical support workers
+231,4415,Filing and Copying Clerks,4 - Clerical support workers
+232,4416,Personnel Clerks,4 - Clerical support workers
+233,4419,Clerical Support Workers Not Elsewhere Classified,4 - Clerical support workers
+234,5111,Travel Attendants and Travel Stewards,5 - Service and sales workers
+235,5112,Transport Conductors,5 - Service and sales workers
+236,5113,Travel Guides,5 - Service and sales workers
+237,5120,Cooks,5 - Service and sales workers
+238,5131,Waiters,5 - Service and sales workers
+239,5132,Bartenders,5 - Service and sales workers
+240,5141,Hairdressers,5 - Service and sales workers
+241,5142,Beauticians and Related Workers,5 - Service and sales workers
+242,5151,"Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishments",5 - Service and sales workers
+243,5152,Domestic Housekeepers,5 - Service and sales workers
+244,5153,Building Caretakers,5 - Service and sales workers
+245,5161,"Astrologers, Fortune-tellers and Related Workers",5 - Service and sales workers
+246,5162,Companions and Valets,5 - Service and sales workers
+247,5163,Undertakers and Embalmers,5 - Service and sales workers
+248,5164,Pet Groomers and Animal Care Workers,5 - Service and sales workers
+249,5165,Driving Instructors,5 - Service and sales workers
+250,5169,Personal Services Workers Not Elsewhere Classified,5 - Service and sales workers
+251,5211,Stall and Market Salespersons,5 - Service and sales workers
+252,5212,Street Food Salespersons,5 - Service and sales workers
+253,5221,Shopkeepers,5 - Service and sales workers
+254,5222,Shop Supervisors,5 - Service and sales workers
+255,5223,Shop Sales Assistants,5 - Service and sales workers
+256,5230,Cashiers and Ticket Clerks,5 - Service and sales workers
+257,5241,Fashion and Other Models,5 - Service and sales workers
+258,5242,Sales Demonstrators,5 - Service and sales workers
+259,5243,Door-to-door Salespersons,5 - Service and sales workers
+260,5244,Contact Centre Salespersons,5 - Service and sales workers
+261,5245,Service Station Attendants,5 - Service and sales workers
+262,5246,Food Service Counter Attendants,5 - Service and sales workers
+263,5311,Child Care Workers,5 - Service and sales workers
+264,5312,Teachers' Aides,5 - Service and sales workers
+265,5321,Health Care Assistants,5 - Service and sales workers
+266,5322,Home-based Personal Care Workers,5 - Service and sales workers
+267,5329,Personal Care Workers in Health Services Not Elsewhere Classified,5 - Service and sales workers
+268,5411,Fire Fighters,5 - Service and sales workers
+269,5412,Police Officers,5 - Service and sales workers
+270,5413,Prison Guards,5 - Service and sales workers
+271,5414,Security Guards,5 - Service and sales workers
+272,5419,Protective Services Workers Not Elsewhere Classified,5 - Service and sales workers
+273,6111,Field Crop and Vegetable Growers,"6 - Skilled agricultural, forestry and fishery workers"
+274,6112,Tree and Shrub Crop Growers,"6 - Skilled agricultural, forestry and fishery workers"
+275,6113,"Gardeners, Horticultural and Nursery Growers","6 - Skilled agricultural, forestry and fishery workers"
+276,6114,Mixed Crop Growers,"6 - Skilled agricultural, forestry and fishery workers"
+277,6121,Livestock and Dairy Producers,"6 - Skilled agricultural, forestry and fishery workers"
+278,6122,Poultry Producers,"6 - Skilled agricultural, forestry and fishery workers"
+279,6123,Apiarists and Sericulturists,"6 - Skilled agricultural, forestry and fishery workers"
+280,6129,Animal Producers Not Elsewhere Classified,"6 - Skilled agricultural, forestry and fishery workers"
+281,6130,Mixed Crop and Animal Producers,"6 - Skilled agricultural, forestry and fishery workers"
+282,6210,Forestry and Related Workers,"6 - Skilled agricultural, forestry and fishery workers"
+283,6221,Aquaculture Workers,"6 - Skilled agricultural, forestry and fishery workers"
+284,6222,Inland and Coastal Waters Fishery Workers,"6 - Skilled agricultural, forestry and fishery workers"
+285,6223,Deep-sea Fishery Workers,"6 - Skilled agricultural, forestry and fishery workers"
+286,6224,Hunters and Trappers,"6 - Skilled agricultural, forestry and fishery workers"
+287,6310,Subsistence Crop Farmers,"6 - Skilled agricultural, forestry and fishery workers"
+288,6320,Subsistence Livestock Farmers,"6 - Skilled agricultural, forestry and fishery workers"
+289,6330,Subsistence Mixed Crop and Livestock Farmers,"6 - Skilled agricultural, forestry and fishery workers"
+290,6340,"Subsistence Fishers, Hunters, Trappers and Gatherers","6 - Skilled agricultural, forestry and fishery workers"
+291,7111,House Builders,7 - Craft and related trades workers
+292,7112,Bricklayers and Related Workers,7 - Craft and related trades workers
+293,7113,"Stonemasons, Stone Cutters, Splitters and Carvers",7 - Craft and related trades workers
+294,7114,"Concrete Placers, Concrete Finishers and Related Workers",7 - Craft and related trades workers
+295,7115,Carpenters and Joiners,7 - Craft and related trades workers
+296,7119,Building Frame and Related Trades Workers Not Elsewhere Classified,7 - Craft and related trades workers
+297,7121,Roofers,7 - Craft and related trades workers
+298,7122,Floor Layers and Tile Setters,7 - Craft and related trades workers
+299,7123,Plasterers,7 - Craft and related trades workers
+300,7124,Insulation Workers,7 - Craft and related trades workers
+301,7125,Glaziers,7 - Craft and related trades workers
+302,7126,Plumbers and Pipe Fitters,7 - Craft and related trades workers
+303,7127,Air Conditioning and Refrigeration Mechanics,7 - Craft and related trades workers
+304,7131,Painters and Related Workers,7 - Craft and related trades workers
+305,7132,Spray Painters and Varnishers,7 - Craft and related trades workers
+306,7133,Building Structure Cleaners,7 - Craft and related trades workers
+307,7211,Metal Moulders and Coremakers,7 - Craft and related trades workers
+308,7212,Welders and Flame Cutters,7 - Craft and related trades workers
+309,7213,Sheet Metal Workers,7 - Craft and related trades workers
+310,7214,Structural Metal Preparers and Erectors,7 - Craft and related trades workers
+311,7215,Riggers and Cable Splicers,7 - Craft and related trades workers
+312,7221,"Blacksmiths, Hammersmiths and Forging Press Workers",7 - Craft and related trades workers
+313,7222,Toolmakers and Related Workers,7 - Craft and related trades workers
+314,7223,Metal Working Machine Tool Setters and  Operators,7 - Craft and related trades workers
+315,7224,"Metal Polishers, Wheel Grinders and Tool Sharpeners",7 - Craft and related trades workers
+316,7231,Motor Vehicle Mechanics and Repairers,7 - Craft and related trades workers
+317,7232,Aircraft Engine Mechanics and Repairers,7 - Craft and related trades workers
+318,7233,Agricultural and Industrial Machinery Mechanics and Repairers,7 - Craft and related trades workers
+319,7234,Bicycle and Related Repairers,7 - Craft and related trades workers
+320,7311,Precision-instrument Makers and Repairers,7 - Craft and related trades workers
+321,7312,Musical Instrument Makers and Tuners,7 - Craft and related trades workers
+322,7313,Jewellery and Precious Metal Workers,7 - Craft and related trades workers
+323,7314,Potters and Related Workers,7 - Craft and related trades workers
+324,7315,"Glass Makers, Cutters, Grinders and Finishers",7 - Craft and related trades workers
+325,7316,"Sign Writers, Decorative Painters, Engravers and Etchers",7 - Craft and related trades workers
+326,7317,"Handicraft Workers in Wood, Basketry and Related Materials",7 - Craft and related trades workers
+327,7318,"Handicraft Workers in Textile, Leather and Related Materials",7 - Craft and related trades workers
+328,7321,Pre-press Technicians,7 - Craft and related trades workers
+329,7322,Printers,7 - Craft and related trades workers
+330,7323,Print Finishing and Binding Workers,7 - Craft and related trades workers
+331,7411,Building and Related Electricians,7 - Craft and related trades workers
+332,7412,Electrical Mechanics and Fitters,7 - Craft and related trades workers
+333,7413,Electrical Line Installers and Repairers,7 - Craft and related trades workers
+334,7421,Electronics Mechanics and Servicers,7 - Craft and related trades workers
+335,7422,Information and Communications Technology Installers and Servicers,7 - Craft and related trades workers
+336,7511,"Butchers, Fishmongers and Related Food Preparers",7 - Craft and related trades workers
+337,7512,"Bakers, Pastry-cooks and Confectionery Makers",7 - Craft and related trades workers
+338,7513,Dairy Products Makers,7 - Craft and related trades workers
+339,7514,"Fruit, Vegetable and Related Preservers",7 - Craft and related trades workers
+340,7515,Food and Beverage Tasters and Graders,7 - Craft and related trades workers
+341,7516,Tobacco Preparers and Tobacco Products Makers,7 - Craft and related trades workers
+342,7521,Wood Treaters,7 - Craft and related trades workers
+343,7522,Cabinet-makers and Related Workers,7 - Craft and related trades workers
+344,7523,Woodworking Machine Tool Setters and Operators,7 - Craft and related trades workers
+345,7531,"Tailors, Dressmakers, Furriers and Hatters",7 - Craft and related trades workers
+346,7532,Garment and Related Patternmakers and Cutters,7 - Craft and related trades workers
+347,7533,"Sewing, Embroidery and Related Workers",7 - Craft and related trades workers
+348,7534,Upholsterers and Related Workers,7 - Craft and related trades workers
+349,7535,"Pelt Dressers, Tanners and Fellmongers",7 - Craft and related trades workers
+350,7536,Shoemakers and Related Workers,7 - Craft and related trades workers
+351,7541,Underwater Divers,7 - Craft and related trades workers
+352,7542,Shotfirers and Blasters,7 - Craft and related trades workers
+353,7543,Product Graders and Testers (except Foods and Beverages),7 - Craft and related trades workers
+354,7544,Fumigators and Other Pest and Weed Controllers,7 - Craft and related trades workers
+355,7549,Craft and Related Workers not Elsewhere Classified,7 - Craft and related trades workers
+356,8111,Miners and Quarriers,"8 - Plant and machine operators, and assemblers"
+357,8112,Mineral and Stone Processing Plant Operators,"8 - Plant and machine operators, and assemblers"
+358,8113,Well Drillers and Borers and Related Workers,"8 - Plant and machine operators, and assemblers"
+359,8114,"Cement, Stone and Other Mineral Products Machine Operators","8 - Plant and machine operators, and assemblers"
+360,8121,Metal Processing Plant Operators,"8 - Plant and machine operators, and assemblers"
+361,8122,"Metal Finishing, Plating and Coating Machine Operators","8 - Plant and machine operators, and assemblers"
+362,8131,Chemical Products Plant and Machine Operators,"8 - Plant and machine operators, and assemblers"
+363,8132,Photographic Products Machine Operators,"8 - Plant and machine operators, and assemblers"
+364,8141,Rubber Products Machine Operators,"8 - Plant and machine operators, and assemblers"
+365,8142,Plastic Products Machine Operators,"8 - Plant and machine operators, and assemblers"
+366,8143,Paper Products Machine Operators,"8 - Plant and machine operators, and assemblers"
+367,8151,"Fibre Preparing, Spinning and Winding Machine Operators","8 - Plant and machine operators, and assemblers"
+368,8152,Weaving and Knitting Machine Operators,"8 - Plant and machine operators, and assemblers"
+369,8153,Sewing Machine Operators,"8 - Plant and machine operators, and assemblers"
+370,8154,"Bleaching, Dyeing and Fabric Cleaning Machine Operators","8 - Plant and machine operators, and assemblers"
+371,8155,Fur and Leather Preparing Machine Operators,"8 - Plant and machine operators, and assemblers"
+372,8156,Shoemaking and Related Machine Operators,"8 - Plant and machine operators, and assemblers"
+373,8157,Laundry Machine Operators,"8 - Plant and machine operators, and assemblers"
+374,8159,"Textile, Fur and Leather Products Machine Operators Not Elsewhere Classified","8 - Plant and machine operators, and assemblers"
+375,8160,Food and Related Products Machine Operators,"8 - Plant and machine operators, and assemblers"
+376,8171,Pulp and Papermaking Plant Operators,"8 - Plant and machine operators, and assemblers"
+377,8172,Wood Processing Plant Operators,"8 - Plant and machine operators, and assemblers"
+378,8181,Glass and Ceramics Plant Operators,"8 - Plant and machine operators, and assemblers"
+379,8182,Steam Engine and Boiler Operators,"8 - Plant and machine operators, and assemblers"
+380,8183,"Packing, Bottling and Labelling Machine Operators","8 - Plant and machine operators, and assemblers"
+381,8211,Mechanical Machinery Assemblers,"8 - Plant and machine operators, and assemblers"
+382,8212,Electrical and Electronic Equipment Assemblers,"8 - Plant and machine operators, and assemblers"
+383,8219,Assemblers Not Elsewhere Classified,"8 - Plant and machine operators, and assemblers"
+384,8311,Locomotive Engine Drivers,"8 - Plant and machine operators, and assemblers"
+385,8312,"Railway Brake, Signal and Switch Operators","8 - Plant and machine operators, and assemblers"
+386,8321,Motorcycle Drivers,"8 - Plant and machine operators, and assemblers"
+387,8322,"Car, Taxi and Van Drivers","8 - Plant and machine operators, and assemblers"
+388,8331,Bus and Tram Drivers,"8 - Plant and machine operators, and assemblers"
+389,8332,Heavy Truck and Lorry Drivers,"8 - Plant and machine operators, and assemblers"
+390,8341,Mobile Farm and Forestry Plant Operators,"8 - Plant and machine operators, and assemblers"
+391,8342,Earthmoving and Related Plant Operators,"8 - Plant and machine operators, and assemblers"
+392,8343,"Crane, hoist and related plant operators","8 - Plant and machine operators, and assemblers"
+393,8344,Lifting Truck Operators,"8 - Plant and machine operators, and assemblers"
+394,8350,Ships' Deck Crews and Related Workers,"8 - Plant and machine operators, and assemblers"
+395,9111,Domestic Cleaners and Helpers,9 - Elementary occupations
+396,9112,"Cleaners and Helpers in Offices, Hotels and Other Establishments",9 - Elementary occupations
+397,9121,Hand Launderers and Pressers,9 - Elementary occupations
+398,9122,Vehicle Cleaners,9 - Elementary occupations
+399,9123,Window Cleaners,9 - Elementary occupations
+400,9129,Other Cleaning Workers,9 - Elementary occupations
+401,9211,Crop Farm Labourers,9 - Elementary occupations
+402,9212,Livestock Farm Labourers,9 - Elementary occupations
+403,9213,Mixed Crop and Livestock Farm Labourers,9 - Elementary occupations
+404,9214,Garden and Horticultural Labourers,9 - Elementary occupations
+405,9215,Forestry Labourers,9 - Elementary occupations
+406,9216,Fishery and Aquaculture Labourers,9 - Elementary occupations
+407,9311,Mining and Quarrying Labourers,9 - Elementary occupations
+408,9312,Civil Engineering Labourers,9 - Elementary occupations
+409,9313,Building Construction Labourers,9 - Elementary occupations
+410,9321,Hand Packers,9 - Elementary occupations
+411,9329,Manufacturing Labourers Not Elsewhere Classified,9 - Elementary occupations
+412,9331,Hand and Pedal Vehicle Drivers,9 - Elementary occupations
+413,9332,Drivers of Animal-drawn Vehicles and Machinery,9 - Elementary occupations
+414,9333,Freight Handlers,9 - Elementary occupations
+415,9334,Shelf Fillers,9 - Elementary occupations
+416,9411,Fast Food Preparers,9 - Elementary occupations
+417,9412,Kitchen Helpers,9 - Elementary occupations
+418,9510,Street and Related Service Workers,9 - Elementary occupations
+419,9520,Street Vendors (excluding Food),9 - Elementary occupations
+420,9611,Garbage and Recycling Collectors,9 - Elementary occupations
+421,9612,Refuse Sorters,9 - Elementary occupations
+422,9613,Sweepers and Related Labourers,9 - Elementary occupations
+423,9621,"Messengers, Package Deliverers and Luggage Porters",9 - Elementary occupations
+424,9622,Odd Job Persons,9 - Elementary occupations
+425,9623,Meter Readers and Vending-machine Collectors,9 - Elementary occupations
+426,9624,Water and Firewood Collectors,9 - Elementary occupations
+427,9629,Elementary Workers Not Elsewhere Classified,9 - Elementary occupations

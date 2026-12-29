@@ -1,0 +1,10 @@
+capability_key,capability_code,capability_name
+1,Lang,Language
+2,Soc,Social interaction
+3,ProbSolv,Problem solving
+4,Creativity,Creativity
+5,Metacognition,Metacognition and critical thinking
+6,KLM,"Knowledge, learning and memory"
+7,Vision,Vision
+8,Manip,Manipulation
+9,Robot,Robotic intelligence

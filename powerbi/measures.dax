@@ -1,0 +1,42 @@
+-- Create each in a "_Measures" table. Format: whole numbers #,0 ; gaps 0.00 ; percentages 0.0%
+-- OCCUPATION (OECD)
+Occupation Count = DISTINCTCOUNT ( DimOccupation[occupation_key] )
+Average Capability Gap = AVERAGE ( FactAICapabilityExposure[capability_gap] )   -- per domain, lower = closer to AI capability
+Total Capability Gap = AVERAGE ( FactOccupationalClusters[gap_total] )         -- OECD overall index
+Cluster Occupation Count = COUNTROWS ( FactOccupationalClusters )
+Gap Rank = IF ( HASONEVALUE ( DimOccupation[occupation_title] ),
+    RANKX ( ALLSELECTED ( DimOccupation[occupation_title] ), [Total Capability Gap], , ASC, DENSE ) )
+
+-- GENAI OCCUPATIONS (ILO index, ISCO-08)
+ISCO Occupation Count = COUNTROWS ( FactGenAIOccupation )
+Mean GenAI Score = AVERAGE ( FactGenAIOccupation[mean_score] )
+Gradient 3-4 Occupations = CALCULATE ( [ISCO Occupation Count], KEEPFILTERS ( DimGradient[gradient_key] IN { 5, 6 } ) )
+Gradient 3-4 Share = DIVIDE ( [Gradient 3-4 Occupations], [ISCO Occupation Count] )
+
+-- EMPLOYMENT (ILOSTAT). Verify exposure category names after import; subtotal categories would double count.
+Total Employment =
+VAR Detail =
+    FILTER ( VALUES ( DimExposure[exposure_key] ), CALCULATE ( SELECTEDVALUE ( DimExposure[is_total_exposure] ) ) = 0 )
+VAR SexFilter =
+    IF ( ISFILTERED ( DimGender[sex] ), VALUES ( DimGender[sex] ), TREATAS ( { "Total" }, DimGender[sex] ) )
+RETURN
+    SUMX (
+        VALUES ( DimCountry[country_key] ),
+        VAR Yr = IF ( ISFILTERED ( DimDate[year] ), MAX ( DimDate[year] ),
+            CALCULATE ( MAX ( FactEmploymentExposure[date_key] ), REMOVEFILTERS ( DimExposure ), REMOVEFILTERS ( DimGender ) ) )
+        RETURN
+            CALCULATE ( SUM ( FactEmploymentExposure[employment_thousands] ),
+                KEEPFILTERS ( Detail ), SexFilter, DimDate[year] = Yr,
+                KEEPFILTERS ( DimCountry[is_aggregate] = 0 ),
+                FILTER ( FactEmploymentExposure, ISBLANK ( FactEmploymentExposure[obs_status] ) || FactEmploymentExposure[obs_status] <> "Unreliable" ) )
+    )
+Employment by Exposure = [Total Employment]
+High Exposure Employment =
+CALCULATE ( [Total Employment], KEEPFILTERS ( FILTER ( VALUES ( DimExposure[exposure_name] ),
+    CONTAINSSTRING ( DimExposure[exposure_name], "Gradient: 3" ) || CONTAINSSTRING ( DimExposure[exposure_name], "Gradient: 4" ) ) ) )
+High Exposure Employment % = DIVIDE ( [High Exposure Employment], CALCULATE ( [Total Employment], REMOVEFILTERS ( DimExposure ) ) )
+Male Employment = CALCULATE ( [Total Employment], DimGender[sex] = "Male" )
+Female Employment = CALCULATE ( [Total Employment], DimGender[sex] = "Female" )
+Gender Employment Difference = [Male Employment] - [Female Employment]
+Country Employment Rank = IF ( HASONEVALUE ( DimCountry[country_name] ),
+    RANKX ( ALLSELECTED ( DimCountry[country_name] ), [Total Employment], , DESC, DENSE ) )

@@ -1,0 +1,10 @@
+# Methodology and cleaning decisions
+
+1. **Raw data preservation:** downloaded workbooks and CSVs remain in `data/raw/`; transformations write to `data/processed/`.
+2. **OECD:** read the `Data` worksheet using Excel row 3 as the header (`header=2`); remove the single descriptive placeholder row whose occupation code is not O*NET-SOC format; validate unique codes; convert capability and demand fields to numeric. Final grain: one valid O*NET-SOC occupation (879 rows).
+3. **ILO task scores:** remove exact duplicate rows, zero-pad ISCO-08 codes, preserve task-level scores, and aggregate to one row per ISCO-08 occupation using the source occupation-level mean, standard deviation, exposure gradient and task count. Final grains: 3,265 tasks and 427 occupations.
+4. **ILOSTAT:** accept either code+label or label-only exports. For the supplied label-only extract, retain area and exposure labels in generic `area_identifier` / `exposure_identifier` fields; do not fabricate official codes. Convert year and employment to numeric, drop rows missing essential values, reject duplicate area/sex/exposure/year observations, preserve observation-status flags, and do not impute missing values.
+5. **Employment status:** explicitly `Unreliable` values are excluded from the Power BI Total Employment measure. `Break in series` and blank statuses remain visible and should be reviewed in context.
+6. **Classification separation:** OECD O*NET-SOC and ILO ISCO-08 datasets are analysed separately; no name-based join is performed.
+7. **Statistics:** Kruskal-Wallis tests compare occupational groups; epsilon-squared is reported as an effect-size estimate. Spearman correlations describe monotonic association among OECD capability gaps. These are descriptive analyses, not causal estimates.
+8. **Clustering:** standardise the nine OECD capability-gap variables, fit K-Means with fixed random seed and multiple initialisations, inspect silhouette/inertia across k=2..8, use PCA only for 2D visualisation, and assess resampling stability with adjusted Rand index. Three clusters are retained for interpretability even though k=2 has the highest silhouette.

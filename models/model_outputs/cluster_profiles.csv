@@ -1,0 +1,4 @@
+cluster_id,occupations,gap_total,gap_lang,gap_soc,gap_probsolv,gap_creativity,gap_metacognition,gap_klm,gap_vision,gap_manip,gap_robot
+1,324,1.498,0.033,0.382,0.347,0.001,0.382,0.06,0.104,0.79,0.466
+2,222,4.146,0.093,0.799,0.911,0.029,0.852,0.434,0.726,1.709,1.478
+3,333,5.398,0.948,1.748,1.873,0.143,1.877,1.016,0.076,0.155,0.146
