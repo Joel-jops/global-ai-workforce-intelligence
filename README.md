@@ -4,13 +4,13 @@ An end-to-end analytics project examining how current AI capabilities relate to 
 
 
 <p align="center">
-  <img src="images/executive_overview.png" width="100%">
+  <img src="images/overview.png" width="100%">
 </p>
 
 ## 📊 Project Dashboard
 
 ### 1. Global Workforce Overview
-![Global Workforce Overview](images/executive_overview.png)
+![Global Workforce Overview](images/overview.png)
 
 ### 2. Occupational AI Exposure
 ![Occupational AI Exposure](images/occupational_exposure.png)
