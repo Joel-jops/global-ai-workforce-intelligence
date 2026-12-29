@@ -2,6 +2,22 @@
 
 An end-to-end analytics project examining how current AI capabilities relate to occupational requirements and how generative-AI task exposure is distributed across occupations and employment groups.
 
+
+<p align="center">
+  <img src="images/executive_overview.png" width="100%">
+</p>
+
+## 📊 Project Dashboard
+
+### 1. Global Workforce Overview
+![Global Workforce Overview](images/executive_overview.png)
+
+### 2. Occupational AI Exposure
+![Occupational AI Exposure](images/occupational_exposure.png)
+
+### 3. Workforce & Reskilling Intelligence
+![Workforce and Reskilling](images/workforce_reskilling.png)
+
 > **Important:** AI exposure is not a prediction of job loss. These measures describe technical capability or task exposure; real employment outcomes depend on adoption, regulation, costs, work redesign and organisational choices.
 
 ## Technology stack
